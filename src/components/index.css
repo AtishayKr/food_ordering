@@ -1,0 +1,60 @@
+.responsive-background {
+  background: none; /* Default for large screens */
+}
+
+@media (max-width: 992px) {
+  /* md breakpoint */
+  .responsive-background {
+    background-image: url("../assets/images/parsvnath.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+}
+
+.trilok-tirth-responsive-background {
+  background: none; /* Default for large screens */
+}
+
+@media (max-width: 992px) {
+  /* md breakpoint */
+  .trilok-tirth-responsive-background {
+    background-image: url("../assets/images/trilok_tirth.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+}
+
+
+/* red strip for advertising */
+.marquee-strip {
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  padding: 5px 0;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+
+.marquee-content {
+  display: inline-block;
+  animation: marquee 15s linear infinite; /* Adjust speed with duration */
+  white-space: nowrap; /* Ensure text stays in a single line */
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%); /* Start from the extreme right */
+  }
+  100% {
+    transform: translateX(-100%); /* End at the extreme left */
+  }
+}
+
+.text-danger {
+  font-weight: bold;
+  font-size: 16px;
+}
+
